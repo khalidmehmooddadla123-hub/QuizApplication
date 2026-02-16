@@ -1,0 +1,90 @@
+
+
+
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz Application</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- QUIZ CARD -->
+    <div class="quiz-card" id="quizCard">
+
+      <h1 class="heading">Quiz Application</h1>
+      <p class="subtitle">Test your knowledge</p>
+      <hr>
+
+      <!-- Question Progress -->
+      <div class="question-progress">
+        <span id="questionCount"></span>
+        <div class="progress-bar">
+          <div id="progress"></div>
+        </div>
+      </div>
+
+      <!-- Score Box -->
+      <div class="score-box">
+        Score: <span id="score">0</span>
+      </div>
+
+      <!-- Question -->
+      <h2 id="questionText"></h2>
+
+      <!-- Options -->
+      <div id="optionsContainer"></div>
+
+      <!-- Feedback -->
+      <div id="feedback"></div>
+
+      <!-- Next Button -->
+      <div class="btn-container">
+        <button id="nextBtn" disabled>
+          Next Question →
+        </button>
+      </div>
+
+    </div>
+
+    <!-- RESULT CARD -->
+    <div class="result-card hidden" id="resultCard">
+
+      <div class="book-icon">📚</div>
+      <h1>Quiz Completed!</h1>
+      <p class="subtitle">Keep Practicing! 💪</p>
+
+      <div class="result-stats">
+        <div>
+          <h2 id="correctAnswers"></h2>
+          <p>Correct Answers</p>
+        </div>
+        <div>
+          <h2 id="totalQuestions"></h2>
+          <p>Total Questions</p>
+        </div>
+        <div>
+          <h2 id="percentage"></h2>
+          <p>Score Percentage</p>
+        </div>
+      </div>
+
+      <div class="progress-bar result-progress">
+        <div id="resultProgress"></div>
+      </div>
+
+      <button id="restartBtn" class="restart-btn">
+        🔄 Restart Quiz
+      </button>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
